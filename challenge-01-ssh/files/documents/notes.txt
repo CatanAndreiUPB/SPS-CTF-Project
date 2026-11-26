@@ -1,0 +1,4 @@
+Maintenance checklist:
+- Review system logs.
+- Remove temporary downloads.
+- Keep the archived configuration with the original message.

@@ -1,0 +1,4 @@
+# Archived message configuration
+message_file=secret.txt
+encoding=base64
+# This is encoding, not encryption.

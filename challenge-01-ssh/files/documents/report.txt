@@ -1,0 +1,3 @@
+Monthly infrastructure report
+All services were operational during the last maintenance window.
+No outstanding tickets were recorded.

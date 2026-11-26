@@ -1,0 +1,13 @@
+services:
+  forgotten-server:
+    build:
+      context: ./challenge-01-ssh
+    image: sps-forgotten-server:local
+    ports:
+      - "${CTF_BIND_IP:-127.0.0.1}:${CTF_SSH_PORT:-2222}:22"
+    init: true
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 128
+    mem_limit: 256m
+    cpus: 1.0
