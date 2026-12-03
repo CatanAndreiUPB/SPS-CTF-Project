@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include <stdlib.h>
 
 void vuln(){
     char name[128];
@@ -8,7 +9,11 @@ void vuln(){
 }
 
 void flag(){
-    printf("\nFLAG_SPS{FLAG_IN_HERE_D}\n");
+    /* The flag is provided by the deployment environment (FLAG) and is NOT
+     * compiled into the distributed binary, so it cannot be recovered with
+     * `strings`. Reaching this function via the overflow prints it. */
+    const char *f = getenv("FLAG");
+    printf("\n%s\n", f ? f : "FLAG_SPS{set_FLAG_env_on_the_server}");
 }
 
 int main(){
